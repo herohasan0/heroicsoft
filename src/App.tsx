@@ -5,7 +5,9 @@ import { locales, defaultLocale } from '@/i18n';
 import HomePage from '@/pages/HomePage';
 import AboutPage from '@/pages/AboutPage';
 import ContactPage from '@/pages/ContactPage';
-import ServicesPage from '@/pages/ServicesPage';
+import WorkPage from '@/pages/WorkPage';
+import LearnPage from '@/pages/LearnPage';
+import CheatsheetPage from '@/pages/CheatsheetPage';
 import PrivacyPage from '@/pages/PrivacyPage';
 import TermsPage from '@/pages/TermsPage';
 import DistanceSalesPage from '@/pages/DistanceSalesPage';
@@ -24,7 +26,10 @@ function LocaleRoute() {
         <Route index element={<HomePage />} />
         <Route path="about" element={<AboutPage />} />
         <Route path="contact" element={<ContactPage />} />
-        <Route path="services" element={<ServicesPage />} />
+        <Route path="work" element={<WorkPage />} />
+        <Route path="services" element={<Navigate to={`/${locale}/work`} replace />} />
+        <Route path="learn" element={<LearnPage />} />
+        <Route path="learn/:sheet" element={<CheatsheetPage />} />
         <Route path="privacy" element={<PrivacyPage />} />
         <Route path="just-ripe/privacy" element={<PrivacyPage ns="justRipePrivacy" date="November 15, 2026" />} />
         <Route path="terms" element={<TermsPage />} />

@@ -1,60 +1,26 @@
 {
   "nav": {
-    "services": "Hizmetler",
-    "about": "Hakkında",
+    "work": "Hizmetler",
+    "learn": "Öğren",
+    "videos": "Videolar",
+    "about": "Hakkımda",
     "contact": "İletişim",
-    "letsTalk": "Konuşalım"
-  },
-  "hero": {
-    "availableBadge": "Yeni projeler için müsait",
-    "title": "Ölçeklenebilir",
-    "titleHighlight": "Dijital Ürünler Geliştiriyorum",
-    "description": "Startuplar ve ajanslar için dönüşüm sağlayan yüksek kaliteli web deneyimleri tasarlıyorum. Minimalist tasarım, maksimum performans.",
-    "hireMe": "Beni İşe Al",
-    "trustedBy": "Güvenilen ekipler"
-  },
-  "services": {
-    "title": "Hizmetler",
-    "subtitle": "Ürün olarak paketlenmiş premium teknik hizmetler. Net fiyatlandırma, tanımlı kapsam, olağanüstü sonuçlar.",
-    "webDev": {
-      "title": "Web Geliştirme",
-      "description": "Next.js ve React ile oluşturulmuş ölçeklenebilir, yüksek performanslı web siteleri.",
-      "price": "2.500$'dan başlayan"
-    },
-    "appDesign": {
-      "title": "Uygulama Tasarımı",
-      "description": "Mobil ve web uygulamaları için kullanıcı odaklı UI/UX tasarımı.",
-      "price": "1.500$'dan başlayan"
-    },
-    "apiIntegration": {
-      "title": "API Entegrasyonu",
-      "description": "Üçüncü taraf API'ler ve backend hizmetlerinin sorunsuz entegrasyonu.",
-      "price": "1.000$'dan başlayan"
-    },
-    "bookNow": "Hemen Rezervasyon Yap"
+    "menu": "Menüyü aç",
+    "close": "Menüyü kapat",
+    "theme": "Açık veya koyu tema",
+    "otherLang": "EN",
+    "otherLangName": "English"
   },
   "footer": {
-    "cta": "Hadi birlikte",
-    "ctaHighlight": "olağanüstü bir şeyler yapalım.",
-    "startProject": "Projeye Başla",
-    "navigation": "Navigasyon",
-    "socials": "Sosyal Medya",
-    "newsletter": "Bültene abone ol",
-    "emailPlaceholder": "email@ornek.com",
-    "join": "Katıl",
-    "copyright": "© 2025 Heroicsoft. Tüm hakları saklıdır.",
+    "tagline": "Çalışan yapay zekâ, saat ve parayla ölçülür.",
+    "explore": "Keşfet",
+    "elsewhere": "Diğer kanallar",
+    "legal": "Yasal",
+    "copyright": "© 2026 HeroicSoft. Demo sonuçları hayalî bir şirketten gelir.",
     "privacy": "Gizlilik Politikası",
-    "terms": "Hizmet Şartları",
+    "terms": "Kullanım Koşulları",
     "distanceSales": "Mesafeli Satış Sözleşmesi",
-    "deliveryReturn": "Teslimat ve İade Şartları",
-    "links": {
-      "services": "Hizmetler",
-      "about": "Hakkında",
-      "twitter": "Twitter",
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
-      "email": "E-posta"
-    }
+    "deliveryReturn": "Teslimat ve İade Şartları"
   },
   "privacy": {
     "badge": "Yasal Belge",
@@ -334,222 +300,63 @@
     }
   },
   "about": {
-    "title": "Hakkımda",
-    "role": "Full Stack Geliştirici & Tasarımcı",
-    "intro": {
-      "paragraph1": "8 yılı aşkın deneyimle olağanüstü web deneyimleri oluşturan tutkulu bir dijital yaratıcıyım. Teknolojiye olan yolculuğum, işlerin nasıl çalıştığına dair bir merakla başladı ve ölçeklenebilir, kullanıcı odaklı dijital ürünler yaratmaya adanmış bir kariyere dönüştü.",
-      "paragraph2": "Modern web teknolojilerinde uzmanlaşıyorum, teknik uzmanlığı yaratıcı tasarım düşüncesiyle birleştirerek sadece harika görünmekle kalmayıp aynı zamanda olağanüstü performans gösteren çözümler sunuyorum."
-    },
-    "stats": {
-      "projects": {
-        "value": "150+",
-        "label": "Tamamlanan Proje"
+    "title": "Fabrikalar için yapay zekâ araçları kuruyorum ve nasıl çalıştıklarını öğretiyorum.",
+    "body": [
+      "Ben Hasan Kahraman, yazılım mühendisiyim. HeroicSoft, yapay zekâ mühendisliğini herkesin önünde, her seferinde çalışan bir uygulamayla öğrendiğim yer.",
+      "Yöntem hep aynı. Bir işletmedeki gerçek bir maliyetten başla: saatler, hatalar, bekleyen müşteriler. Onu ortadan kaldıran en küçük yapay zekâ aracını kur. Tipik durumlarda test et. Rakamı göster, nerede hata yaptığını da göster.",
+      "Dürüst ve tekrarlanabilir olsun diye her uygulama tek bir hayalî şirkette, Bramlow Valves'ta yapılıyor; böylece her bölüm bir öncekinin üstüne ekleniyor."
+    ],
+    "principlesTitle": "Nasıl çalışırım",
+    "principles": [
+      {
+        "t": "Önce demo",
+        "d": "Teoriyi duymadan önce çalıştığını görürsünüz."
       },
-      "clients": {
-        "value": "80+",
-        "label": "Mutlu Müşteri"
+      {
+        "t": "Etiketli rakamlar",
+        "d": "Önce ve sonra, saat ve para olarak, “bu demoda” notuyla."
       },
-      "experience": {
-        "value": "8+",
-        "label": "Yıllık Deneyim"
+      {
+        "t": "Sınırlar gösterilir",
+        "d": "Her uygulama bir hata durumunu ve çözümünü gösterir."
       },
-      "satisfaction": {
-        "value": "%100",
-        "label": "Müşteri Memnuniyeti"
+      {
+        "t": "Sade dil",
+        "d": "Teknolojinin gerçek adı, ardından açıklaması."
       }
-    },
-    "skills": {
-      "title": "En İyi Yaptıklarım",
-      "development": {
-        "title": "Geliştirme",
-        "description": "React, Next.js ve Node.js gibi modern frameworkler ile ölçeklenebilir web uygulamaları geliştirme."
-      },
-      "design": {
-        "title": "Tasarım",
-        "description": "Kullanılabilirlik ve estetik çekicilik odaklı sezgisel kullanıcı arayüzleri oluşturma."
-      },
-      "performance": {
-        "title": "Performans",
-        "description": "Hız, verimlilik ve olağanüstü kullanıcı deneyimi için uygulamaları optimize etme."
-      },
-      "collaboration": {
-        "title": "İşbirliği",
-        "description": "Projeleri zamanında teslim etmek ve beklentileri aşmak için ekiplerle kusursuz çalışma."
-      }
-    },
-    "journey": {
-      "title": "Yolculuğum",
-      "education": {
-        "title": "Eğitim ve Temel",
-        "description": "Bilgisayar Bilimleri diploması ile başladım, burada yazılım mühendisliği prensipleri, algoritmalar ve sistem tasarımında güçlü bir temel oluşturdum. Bu akademik geçmiş, karmaşık zorlukları ele almak için gereken teknik derinliği sağladı."
-      },
-      "career": {
-        "title": "Kariyer Gelişimi",
-        "description": "Önde gelen teknoloji şirketleri ve yenilikçi startuplar ile çalıştım, tüm yığın boyunca deneyim kazandım. MVP'ler oluşturmaktan ürünleri milyonlarca kullanıcıya ölçeklendirmeye kadar, her proje harika yazılımı neyin oluşturduğu hakkında değerli dersler öğretti."
-      },
-      "expertise": {
-        "title": "Güncel Uzmanlık",
-        "description": "Bugün, işletmelerin fikirlerini son teknoloji web teknolojileri aracılığıyla gerçeğe dönüştürmelerine yardımcı olmaya odaklanıyorum. Uzmanlığım frontend frameworklerden, backend mimarilerinden, bulut altyapısına ve aradaki her şeye kadar uzanıyor."
-      }
-    },
-    "cta": {
-      "title": "Birlikte Çalışalım",
-      "description": "Yeni projeler ve fırsatlar hakkında bilgi almakla her zaman ilgileniyorum. Bir sorunuz varsa veya sadece merhaba demek istiyorsanız, iletişime geçmekten çekinmeyin!",
-      "button": "İletişime Geç"
-    }
+    ],
+    "linksTitle": "Beni bulun"
   },
   "contact": {
-    "title": "İletişime Geçin",
-    "subtitle": "Aklınızda bir proje var mı yoksa sadece sohbet etmek mi istiyorsunuz? Sizden haber almayı çok isterim. Bana bir mesaj gönderin, en kısa sürede cevap vereceğim.",
+    "title": "Size saatlere mal olan süreci anlatın.",
+    "subtitle": "Günler süren bir teklif, aynı sorularla dolu bir gelen kutusu, birinin elle hazırladığı bir rapor. Birkaç satır yazın. Bir iş günü içinde yanıt veririm.",
     "info": {
-      "title": "İletişim Bilgileri",
-      "email": {
-        "label": "E-posta"
-      },
-      "phone": {
-        "label": "Telefon"
-      },
-      "location": {
-        "label": "Konum"
-      },
-      "hours": {
-        "label": "Çalışma Saatleri"
-      }
-    },
-    "social": {
-      "title": "Beni Takip Edin"
-    },
-    "availability": {
-      "title": "Mevcut Uygunluk",
-      "description": "Şu anda freelance projeler ve danışmanlık fırsatları için uygunum. Vizyonunuzu hayata geçirmenize nasıl yardımcı olabileceğimi konuşalım."
+      "email": "E-posta",
+      "elsewhere": "Diğer kanallar"
     },
     "form": {
-      "title": "Bana Mesaj Gönderin",
+      "title": "Mesaj gönderin",
       "name": {
         "label": "Adınız",
-        "placeholder": "Ahmet Yılmaz"
+        "placeholder": "Ayşe Demir"
       },
       "email": {
-        "label": "E-posta Adresiniz",
-        "placeholder": "ahmet@ornek.com"
+        "label": "E-postanız",
+        "placeholder": "siz@sirket.com"
       },
       "subject": {
-        "label": "Konu",
-        "placeholder": "Proje Sorgusu"
+        "label": "Şirket ya da konu",
+        "placeholder": "Bir vana üreticisinde teklif süreci"
       },
       "message": {
-        "label": "Mesaj",
-        "placeholder": "Projeniz hakkında bana bilgi verin..."
+        "label": "Bugün ne çok uzun sürüyor?",
+        "placeholder": "Ayda yaklaşık 60 teklif talebi alıyoruz ve her biri iki gün sürüyor…"
       },
-      "submit": "Mesaj Gönder",
-      "response": "Genellikle 24 saat içinde cevap veriyorum."
-    }
-  },
-  "servicesPage": {
-    "title": "Hizmetlerimiz",
-    "subtitle": "İhtiyaçlarınıza özel kapsamlı dijital çözümler. Konseptten lansmanına kadar, sonuç odaklı uçtan uca hizmetler sağlıyoruz.",
-    "startingFrom": "Başlangıç fiyatı",
-    "getStarted": "Başlayın",
-    "services": {
-      "webDev": {
-        "title": "Web Geliştirme",
-        "description": "Optimal performans ve ölçeklenebilirlik için son teknoloji ile oluşturulmuş özel web uygulamaları.",
-        "price": "2.500$",
-        "features": [
-          "Tüm cihazlar için duyarlı tasarım",
-          "Modern frameworkler (React, Next.js, Vue)",
-          "API entegrasyonu ve backend geliştirme",
-          "Performans optimizasyonu",
-          "SEO en iyi uygulamaları"
-        ]
-      },
-      "appDesign": {
-        "title": "Uygulama Tasarımı",
-        "description": "Etkileyici deneyimler yaratan ve kullanıcı memnuniyetini artıran kullanıcı merkezli tasarım.",
-        "price": "1.500$",
-        "features": [
-          "Kullanıcı araştırması ve personalar",
-          "Tel çerçeve ve prototipleme",
-          "Görsel tasarım ve markalama",
-          "Kullanılabilirlik testi",
-          "Tasarım sistemi oluşturma"
-        ]
-      },
-      "apiIntegration": {
-        "title": "API Entegrasyonu",
-        "description": "Üçüncü taraf hizmetlerin sorunsuz entegrasyonu ve özel API geliştirme.",
-        "price": "1.000$",
-        "features": [
-          "RESTful API geliştirme",
-          "Üçüncü taraf hizmet entegrasyonu",
-          "API dokümantasyonu",
-          "Güvenli kimlik doğrulama",
-          "Hız sınırlama ve önbellekleme"
-        ]
-      },
-      "uiux": {
-        "title": "UI/UX Tasarımı",
-        "description": "Kullanıcıların sevdiği sezgisel kullanıcı deneyimleriyle birleştirilmiş güzel arayüzler.",
-        "price": "1.800$",
-        "features": [
-          "Kullanıcı akışı optimizasyonu",
-          "Etkileşimli prototipler",
-          "Erişilebilirlik uyumluluğu",
-          "Mobil öncelikli tasarım",
-          "A/B test stratejisi"
-        ]
-      },
-      "performance": {
-        "title": "Performans Optimizasyonu",
-        "description": "Uzman optimizasyonu ile uygulamanızı hızlandırın ve kullanıcı deneyimini geliştirin.",
-        "price": "1.200$",
-        "features": [
-          "Kod bölme ve lazy loading",
-          "Görsel ve varlık optimizasyonu",
-          "Önbellekleme stratejileri",
-          "Veritabanı sorgusu optimizasyonu",
-          "CDN uygulaması"
-        ]
-      },
-      "security": {
-        "title": "Güvenlik Denetimi",
-        "description": "Kapsamlı güvenlik değerlendirmesi ve en iyi uygulamaların uygulanması.",
-        "price": "2.000$",
-        "features": [
-          "Güvenlik açığı değerlendirmesi",
-          "Penetrasyon testi",
-          "Güvenlik uyumluluğu (GDPR, HIPAA)",
-          "Şifreleme uygulaması",
-          "Güvenlik eğitimi"
-        ]
-      }
-    },
-    "process": {
-      "title": "Sürecimiz",
-      "subtitle": "Baştan sona başarılı proje teslimatını garanti eden kanıtlanmış bir metodoloji.",
-      "steps": {
-        "discovery": {
-          "title": "Keşif",
-          "description": "Derinlemesine danışmanlık yoluyla işletme hedeflerinizi, hedef kitlenizi ve proje gereksinimlerinizi anlayarak başlıyoruz."
-        },
-        "planning": {
-          "title": "Planlama",
-          "description": "Onayınız için detaylı proje yol haritası, teknik mimari ve tasarım maketleri oluşturma."
-        },
-        "development": {
-          "title": "Geliştirme",
-          "description": "Çevik metodoloji, düzenli güncellemeler ve süreç boyunca sürekli test ile çözümünüzü oluşturma."
-        },
-        "launch": {
-          "title": "Lansман ve Destek",
-          "description": "Kapsamlı test, eğitim ve sürekli destek ile projenizi üretime dağıtma."
-        }
-      }
-    },
-    "cta": {
-      "title": "Projenizi Başlatmaya Hazır mısınız?",
-      "description": "Hedeflerinize ulaşmanıza ve vizyonunuzu hayata geçirmenize nasıl yardımcı olabileceğimizi konuşalım.",
-      "button": "İletişime Geçin"
+      "submit": "Mesajı gönder",
+      "sending": "Gönderiliyor…",
+      "success": "Teşekkürler. Mesajınız yolda. Bir iş günü içinde yanıt vereceğim.",
+      "error": "Mesaj gönderilemedi. Lütfen doğrudan help@heroicsoft.com adresine yazın.",
+      "response": "Bülten yok, satış e-postası dizisi yok. Sadece bir yanıt."
     }
   },
   "justRipePrivacy": {
@@ -611,6 +418,372 @@
       "title": "İletişim",
       "content": "Bu gizlilik politikasıyla ilgili sorularınız veya endişeleriniz için bizimle iletişime geçebilirsiniz:",
       "email": "help@heroicsoft.com"
+    }
+  },
+  "common": {
+    "demoNote": "Bu demoda. Bramlow Valves hayalî bir şirkettir.",
+    "bookCall": "20 dakikalık görüşme ayarlayın",
+    "learnFree": "Ücretsiz öğrenin",
+    "watch": "İzle",
+    "soon": "Yakında",
+    "available": "Hazır",
+    "print": "Bu sayfayı yazdır",
+    "back": "Öğren sayfasına dön",
+    "youtube": "YouTube kanalı",
+    "status": {
+      "live": "Yayında",
+      "building": "Hazırlanıyor",
+      "planned": "Planlandı"
+    },
+    "trick": "Püf"
+  },
+  "home": {
+    "title": "Fabrikanız için çalışan yapay zekâ. Saat ve parayla ölçülür.",
+    "lead": "Ben Hasan Kahraman. Üreticiler ve B2B şirketler için yapay zekâ araçları kuruyorum: destek botları, teklif ajanları, verinizi okuyan asistanlar. Sonra her adımı YouTube'da gösteriyorum.",
+    "demo": {
+      "label": "Bramlow Valves demosundan tekrar",
+      "customer": "Müşteri",
+      "bot": "Destek botu",
+      "q": "BV-2040'ın maksimum basıncı nedir?",
+      "a": "BV-2040 en fazla 40 bar (PN40) için uygundur.",
+      "source": "products.md",
+      "quote": "Maximum pressure: 40 bar (PN40)",
+      "answered": "Yanıt süresi",
+      "replay": "Tekrar oynat",
+      "metric": "Yanıt süresi"
+    },
+    "video": {
+      "title": "Nasıl kurulduğunu izleyin: bir fabrika için yapay zekâ destek botu",
+      "lead": "Müşteriler bir yanıt için 6 saat bekliyordu. Bu demoda bot, şirketin kendi dokümanlarından yaklaşık 3 saniyede yanıt veriyor. Yanıt orada yoksa soruyu bir insana devrediyor.",
+      "play": "1. bölümü oynat",
+      "meta": "1. bölüm · RAG · yaklaşık 10 dk",
+      "stepsTitle": "Altı adımda nasıl çalışır",
+      "steps": [
+        {
+          "t": "Dokümanları toplayın",
+          "d": "Teknik föyler, fiyat listesi, garanti, SSS."
+        },
+        {
+          "t": "Parçalara bölün",
+          "d": "Aramanın bulabileceği küçük parçalar."
+        },
+        {
+          "t": "Anlamı sayıya çevirin",
+          "d": "Embedding, bir dizüstü bilgisayarda hesaplanır."
+        },
+        {
+          "t": "Doğru parçaları bulun",
+          "d": "Anlam araması artı tam ürün kodu."
+        },
+        {
+          "t": "Sadece onlardan yanıt verin",
+          "d": "Gemini, kurallar ve sabit bir formatla."
+        },
+        {
+          "t": "Ya da bir insana devredin",
+          "d": "Dokümanda yanıt yoksa tahmin değil, talep açılır."
+        }
+      ],
+      "keyPoint": "Asla tahmin etmez. Bu demoda 30 test sorusunun 30'u doğru."
+    },
+    "builds": {
+      "title": "Hayalî bir fabrika. Her bölümde bir yapay zekâ özelliği.",
+      "lead": "Bramlow Valves, 120 çalışanlı uydurma bir vana üreticisi. Her bölüm ona bir yapay zekâ aracı ekliyor ve öncesini, sonrasını ölçüyor.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Müşteri sorularını yapay zekâ ile yanıtlayın",
+          "tech": "RAG",
+          "status": "live",
+          "metric": "Yanıt süresi",
+          "before": "6h",
+          "after": "3s"
+        },
+        {
+          "n": "02",
+          "t": "Teklifleri günler değil, dakikalar içinde gönderin",
+          "tech": "Yapay zekâ ajanı + araçlar",
+          "status": "building",
+          "metric": "Teklif süresi",
+          "before": "2 gün",
+          "after": "?"
+        },
+        {
+          "n": "03",
+          "t": "ERP, e-posta ve tablolarınızı yapay zekâya bağlayın",
+          "tech": "MCP",
+          "status": "planned"
+        },
+        {
+          "n": "04",
+          "t": "Hataları sevkiyattan önce yakalayın",
+          "tech": "Görüntü modeli",
+          "status": "planned"
+        },
+        {
+          "n": "05",
+          "t": "Fabrika verinize günlük dille soru sorun",
+          "tech": "Text-to-SQL ajanı",
+          "status": "planned"
+        },
+        {
+          "n": "06",
+          "t": "10.000 doküman, yine anında",
+          "tech": "Vektör veritabanı",
+          "status": "planned"
+        }
+      ]
+    },
+    "learn": {
+      "title": "Yapay zekâ mühendisliğini, kurulduğu gibi öğrenin",
+      "lead": "Kurduğum her şey ücretsiz materyale dönüşüyor: bölümleri takip eden bir kurs, tek sayfalık özet kartlar ve rehberler.",
+      "courseTitle": "Fabrikalar için yapay zekâ mühendisliği",
+      "courseLead": "Altı modül, her bölüm için bir tane. Önce fikir, basit çizimlerle. Sonra kod. Sonra test.",
+      "cheatsTitle": "Özet kartlar",
+      "open": "Öğrenme merkezini açın",
+      "sheetTitle": "Tek sayfada RAG"
+    },
+    "about": {
+      "title": "Merhaba, ben Hasan.",
+      "body": [
+        "Yazılım mühendisiyim. Gerçek bir işletme için araçlar kurarak yapay zekâ mühendisliğini herkesin önünde öğreniyorum.",
+        "Önce fikri basit çizimlerle anlatıyorum, sonra kodu gösteriyorum, sonra test ediyorum. Nerede hata yaptığını da gösteriyorum, çünkü güven oradan geliyor."
+      ],
+      "more": "Hakkımda daha fazlası"
+    },
+    "close": {
+      "title": "Her hafta saatlerinizi yiyen bir süreç var mı?",
+      "lead": "Teklifler, destek e-postaları, sipariş kontrolleri, raporlar. Bana anlatın. Yapay zekâ yardımcı olabiliyorsa, nasıl olacağını rakamlarla gösteririm.",
+      "email": "Ya da yazın:"
+    }
+  },
+  "work": {
+    "title": "Şirketinizde gerçek bir işi yapan yapay zekâ",
+    "lead": "Her seferinde tek bir süreç için küçük, test edilmiş yapay zekâ araçları kuruyorum. Her biri bugünkü rakamlarınızla başlar ve ölçülmüş bir sonuçla biter.",
+    "offers": [
+      {
+        "t": "Destek asistanı",
+        "d": "Tekrarlayan müşteri sorularını kendi kılavuzlarınızdan, teknik föylerinizden ve politikalarınızdan yanıtlar. Kaynağını gösterir, yanıtlayamadığını ekibinize iletir.",
+        "tech": "RAG",
+        "ep": "01",
+        "status": "live"
+      },
+      {
+        "t": "Teklif ajanı",
+        "d": "Müşteri e-postasını taslak bir teklife çevirir: ürünler, fiyatlar, stok, teslimat ve nakliye. Her teklifi göndermeden önce bir insan onaylar.",
+        "tech": "Yapay zekâ ajanı + araçlar",
+        "ep": "02",
+        "status": "building"
+      },
+      {
+        "t": "Araçlarınızı bağlayın",
+        "d": "Yapay zekânın ERP'nizi, e-postanızı ve tablolarınızı, sizin seçtiğiniz izinlerle okumasını ve güncellemesini sağlar.",
+        "tech": "MCP",
+        "ep": "03",
+        "status": "planned"
+      },
+      {
+        "t": "Hata tespiti",
+        "d": "Üretim hattındaki hataları kamera görüntülerinden, parça sevk edilmeden önce yakalar.",
+        "tech": "Görüntü modeli",
+        "ep": "04",
+        "status": "planned"
+      },
+      {
+        "t": "Verinize sorun",
+        "d": "“Bu hafta hangi siparişler gecikti?” gibi soruları doğrudan veritabanınızdan yanıtlar.",
+        "tech": "Text-to-SQL",
+        "ep": "05",
+        "status": "planned"
+      }
+    ],
+    "epLabel": "Bölüm",
+    "processTitle": "Birlikte nasıl çalışırız",
+    "process": [
+      {
+        "t": "20 dakikalık görüşme",
+        "d": "Süreci ve bugün size neye mal olduğunu anlatırsınız: saatler, hatalar, bekleme süresi."
+      },
+      {
+        "t": "Küçük bir pilot",
+        "d": "Gerçek dokümanlarınızdan ya da verinizden bir örnek üzerinde kurarım."
+      },
+      {
+        "t": "Okuyabileceğiniz bir test",
+        "d": "Tipik sorular veya durumlar, kimse güvenmeden önce puanlanır."
+      },
+      {
+        "t": "Teslim",
+        "d": "Rakamları, sınırları ve kullanım başına maliyeti görürsünüz."
+      }
+    ],
+    "honest": "Bu sitedeki sonuçlar müşteri projelerinden değil, Bramlow Valves demosundan geliyor."
+  },
+  "learn": {
+    "title": "Yapay zekâ mühendisliğini öğrenin",
+    "lead": "HeroicSoft kanalından ücretsiz materyal. Önce fikir, sade bir dille, sonra kod. Mühendisler için, ve ne satın aldığını anlamak isteyen işletme sahipleri için.",
+    "courseTitle": "Kurs: Fabrikalar için yapay zekâ mühendisliği",
+    "courseLead": "Her modül bir bölüm: bir kavram, Bramlow Valves üzerinde çalışan bir uygulama, bir test ve çoğu eğitimin atladığı püf noktaları.",
+    "modules": [
+      {
+        "n": "1",
+        "t": "RAG: kendi dokümanlarınızdan yanıt",
+        "status": "live",
+        "sheet": "rag",
+        "video": true
+      },
+      {
+        "n": "2",
+        "t": "Yapay zekâ ajanları: araçlarla döngüdeki bir LLM",
+        "status": "building",
+        "sheet": "agents"
+      },
+      {
+        "n": "3",
+        "t": "MCP: yapay zekâyı ERP, e-posta ve tablolara bağlamak",
+        "status": "planned"
+      },
+      {
+        "n": "4",
+        "t": "Üretim hattında görüntü işleme",
+        "status": "planned"
+      },
+      {
+        "n": "5",
+        "t": "Text-to-SQL: veritabanınıza sorun",
+        "status": "planned"
+      },
+      {
+        "n": "6",
+        "t": "Vektör veritabanları: 10.000 doküman, yine anında",
+        "status": "planned"
+      }
+    ],
+    "video": "Video",
+    "sheet": "Özet kart",
+    "cheatsTitle": "Özet kartlar",
+    "cheatsLead": "Her biri tek sayfa. Yazdırın, masanızın yanına asın.",
+    "guidesTitle": "Rehberler",
+    "guidesLead": "Daha uzun yazılar her bölümle birlikte geliyor. İlki: bir yapay zekâ aracına güvenmeden önce onu nasıl test edersiniz.",
+    "videosTitle": "Videolar",
+    "videosLead": "Uzun anlatımlar ve kısa klipler; İngilizce, Türkçe ses seçeneğiyle."
+  },
+  "cheats": {
+    "rag": {
+      "title": "Tek sayfada RAG",
+      "sub": "Retrieval-Augmented Generation",
+      "one": "Yapay zekâ yanıt vermeden önce şirket dokümanlarınızdaki doğru parçaları bulur ve sadece onlardan, kaynağıyla birlikte yanıt verir.",
+      "why": "Sıradan bir LLM fiyatlarınızı, teknik föylerinizi ya da garanti kurallarınızı bilmez, bu yüzden tahmin eder. RAG her soru için ona dokümanlarınızı verir.",
+      "pipeTitle": "Akış: altı kelime",
+      "pipe": [
+        [
+          "Ingest",
+          "PDF'leri, SSS'yi, web sayfalarını yükle",
+          "Klasörleri topla"
+        ],
+        [
+          "Chunk",
+          "~300–800 tokenlik parçalara böl",
+          "Fişlere kes"
+        ],
+        [
+          "Embed",
+          "Her parçayı anlamını taşıyan bir sayı vektörüne çevir",
+          "Her fişe bir anlam adresi ver"
+        ],
+        [
+          "Store",
+          "Vektörleri bir vektör veritabanına kaydet",
+          "Anlama göre dizilmiş bir dolap"
+        ],
+        [
+          "Retrieve",
+          "Soruyu da vektöre çevir, en yakın 3–5 parçayı al",
+          "En ilgili fişleri çek"
+        ],
+        [
+          "Generate",
+          "LLM bu parçalardan yanıt verir ve kaynak gösterir",
+          "Uzman fişleri okur, sonra yanıtlar"
+        ]
+      ],
+      "prodTitle": "Onu üretime hazır yapan şeyler",
+      "prod": [
+        "Kaynak: her yanıt kaynağını gösterir.",
+        "“Bilmiyorum” + devir: ilgili bir şey yoksa bir insana talep açılır.",
+        "Korumalar: dokümanda olmayan fiyat ya da indirim yok.",
+        "Hibrit arama: anlam + tam anahtar kelime, böylece BV-2040 gibi kodlar eşleşir.",
+        "Değerlendirme: her değişiklikten önce ~30 gerçek soru puanlanır.",
+        "Maliyet: küçük, hızlı bir model yanıt başına bir sentin çok altında."
+      ],
+      "tricksTitle": "Çoğu eğitimin atladığı püf noktaları",
+      "tricks": [
+        "Sadece anlam araması BV-2040'ı dördüncü sıraya koydu, BV-2040-SS'in arkasına. Tam ürün koduna ek puan onu birinci yapıyor.",
+        "Sabit bir yanıt formatı zorunlu kılın (devir, yanıt, alıntı), böylece kodunuz ne döndüğünü hep bilir.",
+        "Bir doküman değişince yeniden indeksleyin. Eski dokümanlar kendinden emin ama yanlış yanıtlar verir."
+      ],
+      "mistakesTitle": "Sık yapılan hatalar",
+      "mistakes": [
+        "Çok büyük ya da çok küçük parçalar: yanlış bölümler gelir.",
+        "Güncel olmayan dokümanlar.",
+        "Devir yok: kızgın müşteriler."
+      ]
+    },
+    "agents": {
+      "title": "Tek sayfada yapay zekâ ajanları",
+      "sub": "Araçlarla döngüdeki bir LLM",
+      "one": "Ajan bir sonraki adıma karar verir, bir aracı (kodunuzdaki bir fonksiyonu) çağırır, sonucu okur ve iş bitene kadar tekrarlar.",
+      "why": "Sohbet botu okur: bir arama, bir yanıt. Ajan iş yapar: birçok adım, sırayı kendisi seçer, sonuç bitmiş bir dokümandır.",
+      "pipeTitle": "Döngü: beş kelime",
+      "pipe": [
+        [
+          "Goal",
+          "Müşteri e-postası + “teklif hazırla”",
+          "İş emri"
+        ],
+        [
+          "Reason",
+          "LLM sıradaki aracı seçer",
+          "“Önce, hangi ürünler?”"
+        ],
+        [
+          "Tool call",
+          "JSON olarak döner: araç adı + argümanlar",
+          "Depoyu aramak"
+        ],
+        [
+          "Observe",
+          "Kodunuz aracı çalıştırır, sonuç geri gider",
+          "Deponun yanıtını not etmek"
+        ],
+        [
+          "Finish",
+          "LLM bitti der, kod PDF'i oluşturur",
+          "Taslağı patrona göndermek"
+        ]
+      ],
+      "prodTitle": "Onu üretime hazır yapan şeyler",
+      "prod": [
+        "İz kaydı: her araç çağrısı kaydedilir, bir fiyatın neden verildiğini görürsünüz.",
+        "Korumalar: fiyatlar sadece araçlardan gelir; maksimum indirim vardır.",
+        "İnsan onayı: şirketten bir şey çıkmadan önce bir kişi onaylar.",
+        "Değerlendirme: doğru teklifi bilinen ~20 test e-postası.",
+        "Maliyet: çağrı başına değil, teklif başına hesaplayın."
+      ],
+      "tricksTitle": "Çoğu eğitimin atladığı püf noktaları",
+      "tricks": [
+        "LLM asla hesap yapmaz. Toplamlar, indirimler ve KDV koddan gelir.",
+        "Döngü yaklaşık 15 satır ve bir adım sınırı ister (örneğin 20 araç çağrısı).",
+        "Araç açıklaması komutun ta kendisidir. “Veri getirir” yanlış çağrılar üretir; “ürün kodu ve adet için EUR birim fiyatı” bunu düzeltir.",
+        "İstek belirsiz mi? Tahmin yerine satırı “inceleme gerekli” diye işaretleyin."
+      ],
+      "mistakesTitle": "Sık yapılan hatalar",
+      "mistakes": [
+        "Fiyatları ya da toplamları LLM'e yazdırmak.",
+        "Adım sınırı yok: sonsuz döngü.",
+        "Birbirine benzeyen çok fazla araç.",
+        "İnsan kontrolü olmadan otomatik göndermek."
+      ]
     }
   }
 }

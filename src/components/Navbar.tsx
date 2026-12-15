@@ -1,148 +1,99 @@
-import { motion, AnimatePresence } from "framer-motion";
-import { Link } from "@/components/Link";
-import { useState, useEffect } from "react";
+import { useEffect, useState } from 'react';
+import { NavLink, useLocation, useParams } from 'react-router-dom';
+import { Menu, X } from 'lucide-react';
 import { useTranslations } from '@/i18n';
-import { Menu, X } from "lucide-react";
+import { Link } from '@/components/Link';
+import { Wordmark } from '@/components/Wordmark';
+import { ThemeToggle } from '@/components/ThemeToggle';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { container, LINKS } from '@/components/site';
 
-import { ThemeToggle } from "@/components/ThemeToggle";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+const items = [
+  { key: 'work', href: '/work' },
+  { key: 'learn', href: '/learn' },
+  { key: 'about', href: '/about' },
+  { key: 'contact', href: '/contact' },
+];
 
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const t = useTranslations('nav');
+  const { locale = 'en' } = useParams();
+  const { pathname } = useLocation();
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
+  useEffect(() => { setOpen(false); }, [pathname]);
   useEffect(() => {
-    // Set initial scroll state
-    setScrolled(window.scrollY > 50);
-    
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 50);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
   }, []);
 
-  const navItems = [
-    { key: 'services', href: '/services', isHash: false },
-    { key: 'about', href: '/about', isHash: false },
-    { key: 'contact', href: '/contact', isHash: false }
-  ];
+  const linkCls = ({ isActive }: { isActive: boolean }) =>
+    `relative py-2 text-[15px] font-medium transition-colors ${isActive ? 'text-ink' : 'text-ink-muted hover:text-ink'}` +
+    (isActive ? " after:absolute after:inset-x-0 after:-bottom-0.5 after:h-[2px] after:bg-spark after:content-['']" : '');
 
   return (
-    <>
-      <motion.nav
-        initial={{ y: -100 }}
-        animate={{ y: 0 }}
-        suppressHydrationWarning
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          scrolled
-            ? "bg-white/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 py-3 md:py-4"
-            : "bg-transparent py-4 md:py-6"
-        }`}
-      >
-        <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-24 flex items-center justify-between">
-          <Link
-            href="/"
-            className="text-xl md:text-2xl font-bold tracking-tighter text-slate-900 dark:text-white"
+    <header
+      className={`no-print sticky top-0 z-50 transition-[background-color,box-shadow] duration-300 ${
+        scrolled || open ? 'bg-paper/90 shadow-[0_1px_0_var(--line)] backdrop-blur-md' : 'bg-paper'
+      }`}
+    >
+      <nav className={`${container} flex h-16 items-center justify-between md:h-[72px]`} aria-label="Main">
+        <Link href="/" className="text-[22px] text-ink" aria-label="HeroicSoft home">
+          <Wordmark />
+        </Link>
+
+        <div className="hidden items-center gap-8 md:flex">
+          {items.map((i) => (
+            <NavLink key={i.key} to={`/${locale}${i.href}`} className={linkCls}>
+              {t(i.key)}
+            </NavLink>
+          ))}
+          <a href={LINKS.youtube} target="_blank" rel="noopener noreferrer" className="py-2 text-[15px] font-medium text-ink-muted transition-colors hover:text-ink">
+            {t('videos')}
+          </a>
+          <span className="flex items-center gap-1 pl-2">
+            <LanguageSwitcher />
+            <ThemeToggle />
+          </span>
+        </div>
+
+        <div className="flex items-center gap-1 md:hidden">
+          <LanguageSwitcher />
+          <ThemeToggle />
+          <button
+            type="button"
+            onClick={() => setOpen((o) => !o)}
+            aria-expanded={open}
+            aria-controls="mobile-menu"
+            aria-label={open ? t('close') : t('menu')}
+            className="flex h-10 w-10 items-center justify-center rounded-full text-ink hover:bg-raised"
           >
-            HEROICSOFT
-          </Link>
+            {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
+      </nav>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
-            {navItems.map((item) => (
-              item.isHash ? (
-                <a
-                  key={item.key}
-                  href={item.href}
-                  className="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
-                >
-                  {t(item.key as any)}
-                </a>
-              ) : (
-                <Link
-                  key={item.key}
-                  href={item.href}
-                  className="text-sm font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
-                >
-                  {t(item.key as any)}
-                </Link>
-              )
+      {open && (
+        <div id="mobile-menu" className="md:hidden">
+          <div className={`${container} flex flex-col pb-6`}>
+            {items.map((i) => (
+              <NavLink
+                key={i.key}
+                to={`/${locale}${i.href}`}
+                className={({ isActive }) => `py-3 font-display text-[28px] font-semibold ${isActive ? 'text-ink' : 'text-ink-muted'}`}
+              >
+                {t(i.key)}
+              </NavLink>
             ))}
-          </div>
-
-          {/* Desktop Actions */}
-          <div className="hidden md:flex items-center gap-3 lg:gap-4">
-            <LanguageSwitcher />
-            <ThemeToggle />
-            <Link href="/contact" className="px-4 lg:px-6 py-2.5 bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-sm font-medium rounded-full hover:bg-slate-800 dark:hover:bg-slate-200 transition-all">
-              {t('letsTalk')}
-            </Link>
-          </div>
-
-          {/* Mobile Menu Button */}
-          <div className="flex md:hidden items-center gap-2">
-            <LanguageSwitcher />
-            <ThemeToggle />
-            <button
-              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-slate-900 dark:text-white"
-              aria-label="Toggle menu"
-            >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-            </button>
+            <a href={LINKS.youtube} target="_blank" rel="noopener noreferrer" className="py-3 font-display text-[28px] font-semibold text-ink-muted">
+              {t('videos')}
+            </a>
           </div>
         </div>
-      </motion.nav>
-
-      {/* Mobile Menu */}
-      <AnimatePresence>
-        {mobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            transition={{ duration: 0.2 }}
-            className="fixed inset-0 z-40 md:hidden"
-          >
-            <div className="absolute inset-0 bg-white/95 dark:bg-slate-950/95 backdrop-blur-lg pt-20 px-4">
-              <nav className="flex flex-col space-y-4 max-w-sm mx-auto">
-                {navItems.map((item, index) => (
-                  <motion.div
-                    key={item.key}
-                    initial={{ opacity: 0, x: -20 }}
-                    animate={{ opacity: 1, x: 0 }}
-                    transition={{ delay: index * 0.1 }}
-                  >
-                    <Link
-                      href={item.href}
-                      onClick={() => setMobileMenuOpen(false)}
-                      className="block px-6 py-4 text-lg font-medium text-slate-900 dark:text-white hover:bg-slate-100 dark:hover:bg-slate-900 rounded-xl transition-colors"
-                    >
-                      {t(item.key as any)}
-                    </Link>
-                  </motion.div>
-                ))}
-                <motion.div
-                  initial={{ opacity: 0, x: -20 }}
-                  animate={{ opacity: 1, x: 0 }}
-                  transition={{ delay: navItems.length * 0.1 }}
-                  className="pt-4"
-                >
-                  <Link
-                    href="/contact"
-                    onClick={() => setMobileMenuOpen(false)}
-                    className="block px-6 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-center text-lg font-medium rounded-xl hover:bg-slate-800 dark:hover:bg-slate-200 transition-all"
-                  >
-                    {t('letsTalk')}
-                  </Link>
-                </motion.div>
-              </nav>
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </>
+      )}
+    </header>
   );
 }

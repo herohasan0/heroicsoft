@@ -1,15 +1,13 @@
 import enMessages from '../../messages/en.json';
 import trMessages from '../../messages/tr.json';
-import esMessages from '../../messages/es.json';
 
-export const locales = ['en', 'tr', 'es'] as const;
+export const locales = ['en', 'tr'] as const;
 export type Locale = typeof locales[number];
 export const defaultLocale: Locale = 'en';
 
 const messages = {
   en: enMessages,
   tr: trMessages,
-  es: esMessages,
 };
 
 let currentLocale: Locale = defaultLocale;
