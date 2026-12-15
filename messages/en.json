@@ -1,60 +1,26 @@
 {
   "nav": {
-    "services": "Services",
+    "work": "Work",
+    "learn": "Learn",
+    "videos": "Videos",
     "about": "About",
     "contact": "Contact",
-    "letsTalk": "Let's Talk"
-  },
-  "hero": {
-    "availableBadge": "Available for new projects",
-    "title": "Building Scalable",
-    "titleHighlight": "Digital Products",
-    "description": "I help startups and agencies craft high-fidelity web experiences that convert. Minimalist design, maximum performance.",
-    "hireMe": "Hire Me",
-    "trustedBy": "Trusted by teams at"
-  },
-  "services": {
-    "title": "Services",
-    "subtitle": "Premium technical services packaged as products. Clear pricing, defined scope, exceptional results.",
-    "webDev": {
-      "title": "Web Development",
-      "description": "Scalable, high-performance websites built with Next.js and React.",
-      "price": "From $2,500"
-    },
-    "appDesign": {
-      "title": "App Design",
-      "description": "User-centric UI/UX design for mobile and web applications.",
-      "price": "From $1,500"
-    },
-    "apiIntegration": {
-      "title": "API Integration",
-      "description": "Seamless integration of third-party APIs and backend services.",
-      "price": "From $1,000"
-    },
-    "bookNow": "Book Now"
+    "menu": "Open menu",
+    "close": "Close menu",
+    "theme": "Switch light or dark",
+    "otherLang": "TR",
+    "otherLangName": "Türkçe"
   },
   "footer": {
-    "cta": "Let's build something",
-    "ctaHighlight": "extraordinary.",
-    "startProject": "Start a Project",
-    "navigation": "Navigation",
-    "socials": "Socials",
-    "newsletter": "Subscribe to newsletter",
-    "emailPlaceholder": "email@example.com",
-    "join": "Join",
-    "copyright": "© 2025 Heroicsoft. All rights reserved.",
+    "tagline": "Working AI, measured in hours and money.",
+    "explore": "Explore",
+    "elsewhere": "Elsewhere",
+    "legal": "Legal",
+    "copyright": "© 2026 HeroicSoft. Demo results come from an invented company.",
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "distanceSales": "Distance Sales Contract",
-    "deliveryReturn": "Delivery and Return Terms",
-    "links": {
-      "services": "Services",
-      "about": "About",
-      "twitter": "Twitter",
-      "github": "GitHub",
-      "linkedin": "LinkedIn",
-      "email": "Email"
-    }
+    "deliveryReturn": "Delivery and Return Terms"
   },
   "privacy": {
     "badge": "Legal Document",
@@ -334,222 +300,63 @@
     }
   },
   "about": {
-    "title": "About Me",
-    "role": "Full Stack Developer & Designer",
-    "intro": {
-      "paragraph1": "I'm a passionate digital creator with over 8 years of experience building exceptional web experiences. My journey in tech started with a curiosity about how things work and evolved into a career dedicated to crafting scalable, user-centric digital products.",
-      "paragraph2": "I specialize in modern web technologies, combining technical expertise with creative design thinking to deliver solutions that not only look great but perform exceptionally well."
-    },
-    "stats": {
-      "projects": {
-        "value": "150+",
-        "label": "Projects Completed"
+    "title": "I build AI tools for factories, and teach how they work.",
+    "body": [
+      "I'm Hasan Kahraman, a software engineer. HeroicSoft is where I learn AI engineering in public, one working build at a time.",
+      "The method is always the same. Start from a real cost in a business: hours, errors, waiting customers. Build the smallest AI tool that removes it. Test it on typical cases. Show the number, and show where it fails.",
+      "To keep it honest and repeatable, every build happens inside one invented company, Bramlow Valves, so each episode adds to the last."
+    ],
+    "principlesTitle": "How I work",
+    "principles": [
+      {
+        "t": "Demo first",
+        "d": "You see it working before you hear the theory."
       },
-      "clients": {
-        "value": "80+",
-        "label": "Happy Clients"
+      {
+        "t": "Numbers, labelled",
+        "d": "Before and after, in hours and money, marked “in this demo”."
       },
-      "experience": {
-        "value": "8+",
-        "label": "Years Experience"
+      {
+        "t": "Edges shown",
+        "d": "Every build shows a failure case and its fix."
       },
-      "satisfaction": {
-        "value": "100%",
-        "label": "Client Satisfaction"
+      {
+        "t": "Plain words",
+        "d": "The tech gets its real name, then a translation."
       }
-    },
-    "skills": {
-      "title": "What I Do Best",
-      "development": {
-        "title": "Development",
-        "description": "Building scalable web applications with modern frameworks like React, Next.js, and Node.js."
-      },
-      "design": {
-        "title": "Design",
-        "description": "Creating intuitive user interfaces with a focus on usability and aesthetic appeal."
-      },
-      "performance": {
-        "title": "Performance",
-        "description": "Optimizing applications for speed, efficiency, and exceptional user experience."
-      },
-      "collaboration": {
-        "title": "Collaboration",
-        "description": "Working seamlessly with teams to deliver projects on time and exceed expectations."
-      }
-    },
-    "journey": {
-      "title": "My Journey",
-      "education": {
-        "title": "Education & Foundation",
-        "description": "Started with a degree in Computer Science, where I developed a strong foundation in software engineering principles, algorithms, and system design. This academic background provided the technical depth needed to tackle complex challenges."
-      },
-      "career": {
-        "title": "Career Development",
-        "description": "Worked with leading tech companies and innovative startups, gaining experience across the full stack. From building MVPs to scaling products to millions of users, each project taught valuable lessons about what makes great software."
-      },
-      "expertise": {
-        "title": "Current Expertise",
-        "description": "Today, I focus on helping businesses transform their ideas into reality through cutting-edge web technologies. My expertise spans frontend frameworks, backend architectures, cloud infrastructure, and everything in between."
-      }
-    },
-    "cta": {
-      "title": "Let's Work Together",
-      "description": "I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!",
-      "button": "Get In Touch"
-    }
+    ],
+    "linksTitle": "Find me"
   },
   "contact": {
-    "title": "Get In Touch",
-    "subtitle": "Have a project in mind or just want to chat? I'd love to hear from you. Send me a message and I'll respond as soon as possible.",
+    "title": "Tell me about the process that costs you hours.",
+    "subtitle": "A quote that takes days, an inbox full of the same questions, a report someone builds by hand. Write a few lines. I reply within one working day.",
     "info": {
-      "title": "Contact Information",
-      "email": {
-        "label": "Email"
-      },
-      "phone": {
-        "label": "Phone"
-      },
-      "location": {
-        "label": "Location"
-      },
-      "hours": {
-        "label": "Business Hours"
-      }
-    },
-    "social": {
-      "title": "Follow Me"
-    },
-    "availability": {
-      "title": "Current Availability",
-      "description": "I'm currently available for freelance projects and consulting opportunities. Let's discuss how I can help bring your vision to life."
+      "email": "Email",
+      "elsewhere": "Elsewhere"
     },
     "form": {
-      "title": "Send Me a Message",
+      "title": "Send a message",
       "name": {
-        "label": "Your Name",
-        "placeholder": "John Doe"
+        "label": "Your name",
+        "placeholder": "Ayşe Demir"
       },
       "email": {
-        "label": "Your Email",
-        "placeholder": "john@example.com"
+        "label": "Your email",
+        "placeholder": "you@company.com"
       },
       "subject": {
-        "label": "Subject",
-        "placeholder": "Project Inquiry"
+        "label": "Company or topic",
+        "placeholder": "Quoting at a valve maker"
       },
       "message": {
-        "label": "Message",
-        "placeholder": "Tell me about your project..."
+        "label": "What takes too long today?",
+        "placeholder": "We get about 60 quote requests a month and each takes two days…"
       },
-      "submit": "Send Message",
-      "response": "I typically respond within 24 hours."
-    }
-  },
-  "servicesPage": {
-    "title": "Our Services",
-    "subtitle": "Comprehensive digital solutions tailored to your needs. From concept to launch, we provide end-to-end services that drive results.",
-    "startingFrom": "Starting from",
-    "getStarted": "Get Started",
-    "services": {
-      "webDev": {
-        "title": "Web Development",
-        "description": "Custom web applications built with cutting-edge technologies for optimal performance and scalability.",
-        "price": "$2,500",
-        "features": [
-          "Responsive design for all devices",
-          "Modern frameworks (React, Next.js, Vue)",
-          "API integration and backend development",
-          "Performance optimization",
-          "SEO best practices"
-        ]
-      },
-      "appDesign": {
-        "title": "App Design",
-        "description": "User-centered design that creates engaging experiences and drives user satisfaction.",
-        "price": "$1,500",
-        "features": [
-          "User research and personas",
-          "Wireframing and prototyping",
-          "Visual design and branding",
-          "Usability testing",
-          "Design system creation"
-        ]
-      },
-      "apiIntegration": {
-        "title": "API Integration",
-        "description": "Seamless integration of third-party services and custom API development.",
-        "price": "$1,000",
-        "features": [
-          "RESTful API development",
-          "Third-party service integration",
-          "API documentation",
-          "Secure authentication",
-          "Rate limiting and caching"
-        ]
-      },
-      "uiux": {
-        "title": "UI/UX Design",
-        "description": "Beautiful interfaces combined with intuitive user experiences that users love.",
-        "price": "$1,800",
-        "features": [
-          "User flow optimization",
-          "Interactive prototypes",
-          "Accessibility compliance",
-          "Mobile-first design",
-          "A/B testing strategy"
-        ]
-      },
-      "performance": {
-        "title": "Performance Optimization",
-        "description": "Speed up your application and improve user experience with expert optimization.",
-        "price": "$1,200",
-        "features": [
-          "Code splitting and lazy loading",
-          "Image and asset optimization",
-          "Caching strategies",
-          "Database query optimization",
-          "CDN implementation"
-        ]
-      },
-      "security": {
-        "title": "Security Audit",
-        "description": "Comprehensive security assessment and implementation of best practices.",
-        "price": "$2,000",
-        "features": [
-          "Vulnerability assessment",
-          "Penetration testing",
-          "Security compliance (GDPR, HIPAA)",
-          "Encryption implementation",
-          "Security training"
-        ]
-      }
-    },
-    "process": {
-      "title": "Our Process",
-      "subtitle": "A proven methodology that ensures successful project delivery from start to finish.",
-      "steps": {
-        "discovery": {
-          "title": "Discovery",
-          "description": "We start by understanding your business goals, target audience, and project requirements through in-depth consultation."
-        },
-        "planning": {
-          "title": "Planning",
-          "description": "Creating detailed project roadmap, technical architecture, and design mockups for your approval."
-        },
-        "development": {
-          "title": "Development",
-          "description": "Building your solution with agile methodology, regular updates, and continuous testing throughout the process."
-        },
-        "launch": {
-          "title": "Launch & Support",
-          "description": "Deploying your project to production with comprehensive testing, training, and ongoing support."
-        }
-      }
-    },
-    "cta": {
-      "title": "Ready to Start Your Project?",
-      "description": "Let's discuss how we can help you achieve your goals and bring your vision to life.",
-      "button": "Get In Touch"
+      "submit": "Send message",
+      "sending": "Sending…",
+      "success": "Thanks. Your message is on its way. I'll reply within one working day.",
+      "error": "The message didn't send. Please email help@heroicsoft.com directly.",
+      "response": "No newsletter, no sales sequence. Just a reply."
     }
   },
   "justRipePrivacy": {
@@ -611,6 +418,372 @@
       "title": "Contact",
       "content": "If you have any questions or concerns about this privacy policy, please contact us:",
       "email": "help@heroicsoft.com"
+    }
+  },
+  "common": {
+    "demoNote": "In this demo. Bramlow Valves is an invented company.",
+    "bookCall": "Book a 20-minute call",
+    "learnFree": "Learn it free",
+    "watch": "Watch",
+    "soon": "Coming soon",
+    "available": "Available",
+    "print": "Print this sheet",
+    "back": "Back to Learn",
+    "youtube": "YouTube channel",
+    "status": {
+      "live": "Live",
+      "building": "In progress",
+      "planned": "Planned"
+    },
+    "trick": "Trick"
+  },
+  "home": {
+    "title": "Working AI for your factory, measured in hours and money.",
+    "lead": "I'm Hasan Kahraman. I build AI tools for manufacturers and B2B companies: support bots, quoting agents, assistants that read your data. Then I show every step on YouTube.",
+    "demo": {
+      "label": "Replay from the Bramlow Valves demo",
+      "customer": "Customer",
+      "bot": "Support bot",
+      "q": "What's the max pressure of the BV-2040?",
+      "a": "The BV-2040 is rated for a maximum of 40 bar (PN40).",
+      "source": "products.md",
+      "quote": "Maximum pressure: 40 bar (PN40)",
+      "answered": "Answered in",
+      "replay": "Replay",
+      "metric": "Answer time"
+    },
+    "video": {
+      "title": "Watch it built: an AI support bot for a factory",
+      "lead": "Customers waited 6 hours for an answer. In this demo the bot answers in about 3 seconds, from the company's own documents. When the answer isn't there, it hands the question to a person.",
+      "play": "Play episode 1",
+      "meta": "Episode 1 · RAG · about 10 min",
+      "stepsTitle": "How it works, in six steps",
+      "steps": [
+        {
+          "t": "Collect the documents",
+          "d": "Spec sheets, price list, warranty, FAQ."
+        },
+        {
+          "t": "Cut them into pieces",
+          "d": "Small chunks a search can find."
+        },
+        {
+          "t": "Turn meaning into numbers",
+          "d": "Embeddings, computed on a laptop."
+        },
+        {
+          "t": "Find the right pieces",
+          "d": "Meaning search plus exact part numbers."
+        },
+        {
+          "t": "Answer only from them",
+          "d": "Gemini, with rules and a fixed format."
+        },
+        {
+          "t": "Or hand it to a person",
+          "d": "No answer in the docs means a ticket, not a guess."
+        }
+      ],
+      "keyPoint": "It never guesses. 30 of 30 test questions handled correctly, in this demo."
+    },
+    "builds": {
+      "title": "One invented factory. One AI feature per episode.",
+      "lead": "Bramlow Valves is a made-up valve maker with 120 staff. Each episode adds one AI tool to it and measures the before and after.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Answer customer questions with AI",
+          "tech": "RAG",
+          "status": "live",
+          "metric": "Answer time",
+          "before": "6h",
+          "after": "3s"
+        },
+        {
+          "n": "02",
+          "t": "Send quotes in minutes, not days",
+          "tech": "AI agent + tools",
+          "status": "building",
+          "metric": "Quote time",
+          "before": "2 days",
+          "after": "?"
+        },
+        {
+          "n": "03",
+          "t": "Connect your ERP, email and spreadsheets to AI",
+          "tech": "MCP",
+          "status": "planned"
+        },
+        {
+          "n": "04",
+          "t": "Catch defects before they ship",
+          "tech": "Vision model",
+          "status": "planned"
+        },
+        {
+          "n": "05",
+          "t": "Ask your factory data in plain language",
+          "tech": "Text-to-SQL agent",
+          "status": "planned"
+        },
+        {
+          "n": "06",
+          "t": "10,000 documents, still instant",
+          "tech": "Vector database",
+          "status": "planned"
+        }
+      ]
+    },
+    "learn": {
+      "title": "Learn AI engineering the way it gets built",
+      "lead": "Everything I build turns into free material: a course that follows the episodes, one-page cheatsheets, and guides.",
+      "courseTitle": "AI engineering for factories",
+      "courseLead": "Six modules, one per episode. The idea first, with simple drawings. Then the code. Then the test.",
+      "cheatsTitle": "Cheatsheets",
+      "open": "Open the learning hub",
+      "sheetTitle": "RAG on one page"
+    },
+    "about": {
+      "title": "Hi, I'm Hasan.",
+      "body": [
+        "I'm a software engineer learning AI engineering in public, by building real tools for a business.",
+        "I explain the idea with simple drawings first, then show the code, then test it. I also show where it fails, because that's where trust comes from."
+      ],
+      "more": "More about me"
+    },
+    "close": {
+      "title": "Is there a process that eats hours every week?",
+      "lead": "Quotes, support emails, order checks, reports. Tell me about it. If AI can help, I'll show you how, with numbers.",
+      "email": "Or write to"
+    }
+  },
+  "work": {
+    "title": "AI that does one real job in your company",
+    "lead": "I build small, tested AI tools around one process at a time. Each one starts with your numbers today and ends with a measured result.",
+    "offers": [
+      {
+        "t": "Support assistant",
+        "d": "Answers repetitive customer questions from your own manuals, spec sheets and policies. Shows its source, and passes anything it can't answer to your team.",
+        "tech": "RAG",
+        "ep": "01",
+        "status": "live"
+      },
+      {
+        "t": "Quoting agent",
+        "d": "Turns a customer email into a draft quote: products, prices, stock, delivery and shipping. A person approves every quote before it goes out.",
+        "tech": "AI agent + tools",
+        "ep": "02",
+        "status": "building"
+      },
+      {
+        "t": "Connect your tools",
+        "d": "Lets AI read and update your ERP, email and spreadsheets, with the permissions you choose.",
+        "tech": "MCP",
+        "ep": "03",
+        "status": "planned"
+      },
+      {
+        "t": "Defect detection",
+        "d": "Spots defects on the production line from camera images, before a part ships.",
+        "tech": "Vision model",
+        "ep": "04",
+        "status": "planned"
+      },
+      {
+        "t": "Ask your data",
+        "d": "Answers questions like “Which orders are late this week?” straight from your database.",
+        "tech": "Text-to-SQL",
+        "ep": "05",
+        "status": "planned"
+      }
+    ],
+    "epLabel": "Episode",
+    "processTitle": "How we would work together",
+    "process": [
+      {
+        "t": "A 20-minute call",
+        "d": "You describe the process and what it costs today: hours, errors, waiting time."
+      },
+      {
+        "t": "A small pilot",
+        "d": "I build on a sample of your real documents or data."
+      },
+      {
+        "t": "A test you can read",
+        "d": "Typical questions or cases, scored before anyone relies on it."
+      },
+      {
+        "t": "Hand-over",
+        "d": "You see the numbers, the limits and the cost per use."
+      }
+    ],
+    "honest": "The results on this site come from the Bramlow Valves demo, not from client projects."
+  },
+  "learn": {
+    "title": "Learn AI engineering",
+    "lead": "Free material from the HeroicSoft channel. The idea first, in plain words, then the code. For engineers, and for owners who want to understand what they're buying.",
+    "courseTitle": "Course: AI engineering for factories",
+    "courseLead": "Each module is one episode: a concept, a working build on Bramlow Valves, a test, and the tricks most tutorials skip.",
+    "modules": [
+      {
+        "n": "1",
+        "t": "RAG: answer from your own documents",
+        "status": "live",
+        "sheet": "rag",
+        "video": true
+      },
+      {
+        "n": "2",
+        "t": "AI agents: an LLM in a loop with tools",
+        "status": "building",
+        "sheet": "agents"
+      },
+      {
+        "n": "3",
+        "t": "MCP: connect AI to your ERP, email and sheets",
+        "status": "planned"
+      },
+      {
+        "n": "4",
+        "t": "Computer vision on the production line",
+        "status": "planned"
+      },
+      {
+        "n": "5",
+        "t": "Text-to-SQL: ask your database",
+        "status": "planned"
+      },
+      {
+        "n": "6",
+        "t": "Vector databases: 10,000 documents, still instant",
+        "status": "planned"
+      }
+    ],
+    "video": "Video",
+    "sheet": "Cheatsheet",
+    "cheatsTitle": "Cheatsheets",
+    "cheatsLead": "One page each. Print them, pin them next to your desk.",
+    "guidesTitle": "Guides",
+    "guidesLead": "Longer write-ups arrive with each episode. First up: how to test an AI tool before you trust it.",
+    "videosTitle": "Videos",
+    "videosLead": "Long walkthroughs and short clips, in English with a Turkish audio track."
+  },
+  "cheats": {
+    "rag": {
+      "title": "RAG on one page",
+      "sub": "Retrieval-Augmented Generation",
+      "one": "Before the AI answers, it looks up the right pieces of your company documents and answers only from them, with the source.",
+      "why": "A plain LLM doesn't know your prices, spec sheets or warranty rules, so it guesses. RAG gives it your documents for every question.",
+      "pipeTitle": "The pipeline: six words",
+      "pipe": [
+        [
+          "Ingest",
+          "Load PDFs, FAQ, web pages",
+          "Collect the binders"
+        ],
+        [
+          "Chunk",
+          "Split into pieces of ~300–800 tokens",
+          "Cut into index cards"
+        ],
+        [
+          "Embed",
+          "Turn each piece into a vector of numbers that capture meaning",
+          "Give each card a meaning address"
+        ],
+        [
+          "Store",
+          "Save the vectors in a vector database",
+          "A cabinet sorted by meaning"
+        ],
+        [
+          "Retrieve",
+          "Embed the question, take the 3–5 closest pieces",
+          "Pull the most relevant cards"
+        ],
+        [
+          "Generate",
+          "The LLM answers from those pieces and cites them",
+          "An expert reads the cards, then answers"
+        ]
+      ],
+      "prodTitle": "What makes it production-grade",
+      "prod": [
+        "Citations: every answer shows its source.",
+        "“I don't know” + handoff: nothing relevant found means a ticket for a person.",
+        "Guardrails: no prices or discounts that the documents don't contain.",
+        "Hybrid search: meaning + exact keywords, so part numbers like BV-2040 match.",
+        "Evaluation: ~30 real questions, scored before every change.",
+        "Cost: a small fast model costs a fraction of a cent per answer."
+      ],
+      "tricksTitle": "Tricks most tutorials skip",
+      "tricks": [
+        "Meaning search alone ranked BV-2040 fourth, behind BV-2040-SS. A keyword boost on exact product codes puts it first.",
+        "Force a fixed answer format (handoff, answer, quote) so your code always knows what came back.",
+        "Re-index when a document changes. Old documents give confident wrong answers."
+      ],
+      "mistakesTitle": "Common mistakes",
+      "mistakes": [
+        "Chunks too big or too small: the wrong passages come back.",
+        "Outdated documents.",
+        "No handoff: angry customers."
+      ]
+    },
+    "agents": {
+      "title": "AI agents on one page",
+      "sub": "An LLM in a loop with tools",
+      "one": "An agent decides the next step, calls a tool (a function in your code), reads the result, and repeats until the job is done.",
+      "why": "A chatbot reads: one search, one answer. An agent acts: many steps, it picks the order, and the result is a finished document.",
+      "pipeTitle": "The loop: five words",
+      "pipe": [
+        [
+          "Goal",
+          "The customer email + “make a quote”",
+          "The job ticket"
+        ],
+        [
+          "Reason",
+          "The LLM decides which tool comes next",
+          "“First, which products?”"
+        ],
+        [
+          "Tool call",
+          "Returned as JSON: tool name + arguments",
+          "Picking up the phone to the warehouse"
+        ],
+        [
+          "Observe",
+          "Your code runs the tool; the result goes back",
+          "Writing down the warehouse's answer"
+        ],
+        [
+          "Finish",
+          "The LLM says done; code builds the PDF",
+          "Sending the draft to the boss"
+        ]
+      ],
+      "prodTitle": "What makes it production-grade",
+      "prod": [
+        "Trace: every tool call is logged, so you can see why a price was quoted.",
+        "Guardrails: prices come only from tools; there is a maximum discount.",
+        "Human-in-the-loop: a person approves before anything leaves the company.",
+        "Evaluation: ~20 test emails with known correct quotes.",
+        "Cost: count it per quote, not per call."
+      ],
+      "tricksTitle": "Tricks most tutorials skip",
+      "tricks": [
+        "The LLM never does the maths. Totals, discounts and VAT come from code.",
+        "The loop is about 15 lines, and it needs a step limit (say 20 tool calls).",
+        "The tool description is the prompt. “Gets data” gives wrong calls; “unit price in EUR for a product code and quantity” fixes it.",
+        "Unclear request? Flag the line “needs review” instead of guessing."
+      ],
+      "mistakesTitle": "Common mistakes",
+      "mistakes": [
+        "Letting the LLM write prices or totals.",
+        "No step limit: endless loops.",
+        "Too many similar tools.",
+        "Sending automatically, with no human check."
+      ]
     }
   }
 }

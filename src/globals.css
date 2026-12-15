@@ -2,18 +2,109 @@
 
 @variant dark (.dark &);
 
+/* Brand tokens: HeroicSoft-Consulting/brand/design-system.md */
 :root {
-  --background: #ffffff;
-  --foreground: #0f172a;
+  --paper: #F5F3EE;
+  --raised: #FFFFFF;
+  --line: #DDD9CF;
+  --ink: #15171C;
+  --ink-muted: #585D66;
+  --spark: #E4570F;
+  --spark-text: #B1440A;
+  --spark-soft: #FBE3D4;
+  --forge: #13463F;
+  --forge-deep: #0E3631;
+  --on-forge: #F5F3EE;
+  --on-forge-muted: #B9CEC8;
+  color-scheme: light;
 }
 
 html.dark {
-  --background: #0f172a;
-  --foreground: #f8fafc;
+  --paper: #111317;
+  --raised: #1A1D23;
+  --line: #2C3038;
+  --ink: #ECE9E2;
+  --ink-muted: #A3A7AE;
+  --spark: #F26A1F;
+  --spark-text: #FF8A4C;
+  --spark-soft: #3A2216;
+  /* forge stays a deep field in dark so it still reads as a surface */
+  --forge: #173F39;
+  --forge-deep: #12322D;
+  --on-forge: #ECE9E2;
+  --on-forge-muted: #A9C4BD;
+  color-scheme: dark;
 }
 
+@theme inline {
+  --color-paper: var(--paper);
+  --color-raised: var(--raised);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-spark: var(--spark);
+  --color-spark-text: var(--spark-text);
+  --color-spark-soft: var(--spark-soft);
+  --color-forge: var(--forge);
+  --color-forge-deep: var(--forge-deep);
+  --color-on-forge: var(--on-forge);
+  --color-on-forge-muted: var(--on-forge-muted);
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Legal pages still use slate utilities: map them onto the warm brand neutrals */
+  --color-slate-50: var(--paper);
+  --color-slate-100: var(--raised);
+  --color-slate-200: var(--line);
+  --color-slate-300: var(--ink-muted);
+  --color-slate-400: var(--ink-muted);
+  --color-slate-500: var(--ink-muted);
+  --color-slate-600: var(--ink-muted);
+  --color-slate-700: var(--ink);
+  --color-slate-800: var(--line);
+  --color-slate-900: var(--ink);
+  --color-slate-950: var(--paper);
+}
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
 body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5625;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: balance; }
+p { text-wrap: pretty; }
+
+::selection { background: var(--spark); color: #15171C; }
+:focus-visible { outline: 2px solid var(--spark); outline-offset: 3px; border-radius: 4px; }
+a { text-underline-offset: 0.2em; }
+
+/* Mono labels: uppercase, 0.06em tracking (brand rule) */
+.label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+@keyframes caret { 50% { opacity: 0; } }
+.caret { display: inline-block; width: 0.5ch; height: 1.1em; vertical-align: -0.2em; background: currentColor; animation: caret 1s steps(1) infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+  html, body { background: #fff !important; color: #15171C !important; }
 }

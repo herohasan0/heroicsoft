@@ -1,50 +1,29 @@
-import { motion } from "framer-motion";
+import { useState } from 'react';
+import { ArrowUpRight, Check, Mail, Send } from 'lucide-react';
 import { useTranslations } from '@/i18n';
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import { Mail, Send, Clock, X } from "lucide-react";
-import { useState } from "react";
+import Layout from '@/components/Layout';
+import { socials } from '@/components/Footer';
+import { btnSpark, container, LINKS } from '@/components/site';
+
+const fields = ['name', 'email', 'subject'] as const;
 
 export default function ContactPage() {
   const t = useTranslations('contact');
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    subject: '',
-    message: ''
-  });
+  const [formData, setFormData] = useState({ name: '', email: '', subject: '', message: '' });
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
-  const [errorMessage, setErrorMessage] = useState('');
-
-  const contactInfo = [
-    { icon: Mail, key: 'email', value: 'help@heroicsoft.com' },
-    // { icon: MapPin, key: 'location', value: 'Turkey' },
-    { icon: Clock, key: 'hours', value: '9:00 AM - 6:00 PM PST' },
-  ];
-
-  // const socialLinks = [
-  //   { icon: Github, key: 'github', href: 'https://github.com/herohasan0' },
-  //   { icon: Twitter, key: 'twitter', href: 'https://x.com/hasannka_' },
-  //   { icon: Linkedin, key: 'linkedin', href: 'https://www.linkedin.com/in/hasan-kahraman0/' },
-  // ];
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus('loading');
-    setErrorMessage('');
-
     try {
-      // Using EmailJS - client-side email sending (no backend needed)
+      // EmailJS: client-side email sending (no backend needed)
       const emailjs = (await import('@emailjs/browser')).default;
-      
       const SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
       const TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
       const PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
-
       if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
         throw new Error('EmailJS is not configured. Please set up your EmailJS credentials in .env file.');
       }
-
       await emailjs.send(
         SERVICE_ID,
         TEMPLATE_ID,
@@ -55,256 +34,88 @@ export default function ContactPage() {
           message: formData.message,
           reply_to: formData.email,
         },
-        PUBLIC_KEY
+        PUBLIC_KEY,
       );
-
       setStatus('success');
-      setFormData({
-        name: '',
-        email: '',
-        subject: '',
-        message: ''
-      });
+      setFormData({ name: '', email: '', subject: '', message: '' });
     } catch (error) {
+      console.error(error);
       setStatus('error');
-      setErrorMessage(error instanceof Error ? error.message : 'Something went wrong. Please try again.');
     }
   };
 
-  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-    setFormData(prev => ({
-      ...prev,
-      [e.target.name]: e.target.value
-    }));
-  };
+  const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
+    setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
+
+  const input =
+    'w-full rounded-[8px] border border-line bg-paper px-4 py-3 text-[16px] text-ink placeholder:text-ink-muted/70 transition-colors focus:border-forge focus:outline-none focus:ring-2 focus:ring-forge/25';
 
   return (
-    <main className="min-h-screen bg-white dark:bg-slate-950">
-      <Navbar />
-      
-      <div className="pt-24 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-24 px-4 sm:px-6 md:px-12 lg:px-24">
-        <div className="max-w-6xl mx-auto">
-          {/* Header */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-center mb-8 sm:mb-12 md:mb-16"
-          >
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white mb-4 sm:mb-6">
-              {t('title')}
-            </h1>
-            <p className="text-base sm:text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto px-4">
-              {t('subtitle')}
-            </p>
-          </motion.div>
+    <Layout>
+      <section className={`${container} grid gap-12 pb-24 pt-12 md:pt-20 lg:grid-cols-[1fr_1.15fr] lg:gap-16`}>
+        <div>
+          <h1 className="max-w-[16ch] text-[40px] font-bold leading-[1.05] tracking-[-0.025em] sm:text-[56px]">{t('title')}</h1>
+          <p className="mt-6 max-w-[52ch] text-[18px] leading-[29px] text-ink-muted">{t('subtitle')}</p>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 sm:gap-10 md:gap-12">
-            {/* Contact Information */}
-            <motion.div
-              initial={{ opacity: 0, x: -20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="space-y-8"
-            >
-              <div>
-                <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-6">
-                  {t('info.title')}
-                </h2>
-                <div className="space-y-4">
-                  {contactInfo.map((info, index) => {
-                    const Icon = info.icon;
-                    return (
-                      <motion.div
-                        key={info.key}
-                        initial={{ opacity: 0, y: 10 }}
-                        animate={{ opacity: 1, y: 0 }}
-                        transition={{ delay: 0.3 + index * 0.1 }}
-                        className="flex items-start gap-4 p-4 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800"
-                      >
-                        <div className="w-10 h-10 bg-slate-200 dark:bg-slate-800 rounded-lg flex items-center justify-center flex-shrink-0">
-                          <Icon className="w-5 h-5 text-slate-900 dark:text-white" />
-                        </div>
-                        <div>
-                          <p className="text-sm text-slate-500 dark:text-slate-400 mb-1">
-                            {t(`info.${info.key}.label`)}
-                          </p>
-                          <p className="text-slate-900 dark:text-white font-medium">
-                            {info.value}
-                          </p>
-                        </div>
-                      </motion.div>
-                    );
-                  })}
-                </div>
-              </div>
+          <h2 className="label mt-12 font-mono text-ink-muted">{t('info.email')}</h2>
+          <a href={`mailto:${LINKS.email}`} className="mt-2 inline-flex items-center gap-2 font-mono text-[18px] text-ink underline decoration-line underline-offset-4 hover:decoration-spark">
+            <Mail className="h-5 w-5" /> {LINKS.email}
+          </a>
 
-              {/* Social Links */}
-              {/* <div>
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-4">
-                  {t('social.title')}
-                </h3>
-                <div className="flex gap-4">
-                  {socialLinks.map((social) => {
-                    const Icon = social.icon;
-                    return (
-                      <a
-                        key={social.key}
-                        href={social.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-12 h-12 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-xl flex items-center justify-center hover:bg-slate-900 dark:hover:bg-white hover:text-white dark:hover:text-slate-900 transition-all duration-300 group"
-                      >
-                        <Icon className="w-5 h-5" />
-                      </a>
-                    );
-                  })}
-                </div>
-              </div> */}
-
-              {/* Additional Info */}
-              <div className="p-6 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
-                <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-3">
-                  {t('availability.title')}
-                </h3>
-                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                  {t('availability.description')}
-                </p>
-              </div>
-            </motion.div>
-
-            {/* Contact Form */}
-            <motion.div
-              initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="lg:col-span-2"
-            >
-              <div className="bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8">
-                <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-6">
-                  {t('form.title')}
-                </h2>
-                
-                <form onSubmit={handleSubmit} className="space-y-6">
-                  <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
-                        {t('form.name.label')}
-                      </label>
-                      <input
-                        type="text"
-                        name="name"
-                        value={formData.name}
-                        onChange={handleChange}
-                        placeholder={t('form.name.placeholder')}
-                        required
-                        className="w-full px-4 py-3 bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-slate-900 dark:focus:ring-white transition-all"
-                      />
-                    </div>
-                    
-                    <div>
-                      <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
-                        {t('form.email.label')}
-                      </label>
-                      <input
-                        type="email"
-                        name="email"
-                        value={formData.email}
-                        onChange={handleChange}
-                        placeholder={t('form.email.placeholder')}
-                        required
-                        className="w-full px-4 py-3 bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-slate-900 dark:focus:ring-white transition-all"
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
-                      {t('form.subject.label')}
-                    </label>
-                    <input
-                      type="text"
-                      name="subject"
-                      value={formData.subject}
-                      onChange={handleChange}
-                      placeholder={t('form.subject.placeholder')}
-                      required
-                      className="w-full px-4 py-3 bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-slate-900 dark:focus:ring-white transition-all"
-                    />
-                  </div>
-
-                  <div>
-                    <label className="block text-sm font-medium text-slate-700 dark:text-slate-300 mb-2">
-                      {t('form.message.label')}
-                    </label>
-                    <textarea
-                      name="message"
-                      value={formData.message}
-                      onChange={handleChange}
-                      placeholder={t('form.message.placeholder')}
-                      required
-                      rows={6}
-                      className="w-full px-4 py-3 bg-white dark:bg-slate-950 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-slate-900 dark:focus:ring-white transition-all resize-none"
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    disabled={status === 'loading'}
-                    className="w-full px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-950 rounded-xl font-medium hover:bg-slate-800 dark:hover:bg-slate-200 transition-all duration-300 flex items-center justify-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
-                  >
-                    {status === 'loading' ? (
-                      <>
-                        <div className="w-5 h-5 border-2 border-white dark:border-slate-950 border-t-transparent rounded-full animate-spin"></div>
-                        Sending...
-                      </>
-                    ) : (
-                      <>
-                        <Send className="w-5 h-5" />
-                        {t('form.submit')}
-                      </>
-                    )}
-                  </button>
-                </form>
-
-                {/* Success Message */}
-                {status === 'success' && (
-                  <div className="mt-6 p-4 bg-green-50 dark:bg-green-900/20 border border-green-200 dark:border-green-800 rounded-xl relative">
-                    <button
-                      onClick={() => setStatus('idle')}
-                      className="absolute top-2 right-2 p-1 text-green-800 dark:text-green-200 hover:bg-green-100 dark:hover:bg-green-900/40 rounded transition-colors"
-                      aria-label="Close success message"
-                    >
-                      <X className="w-4 h-4" />
-                    </button>
-                    <p className="text-green-800 dark:text-green-200 text-center font-medium pr-6">
-                      ✓ Message sent successfully! We'll get back to you soon.
-                    </p>
-                  </div>
-                )}
-
-                {/* Error Message */}
-                {status === 'error' && (
-                  <div className="mt-6 p-4 bg-red-50 dark:bg-red-900/20 border border-red-200 dark:border-red-800 rounded-xl">
-                    <p className="text-red-800 dark:text-red-200 text-center font-medium">
-                      ✗ {errorMessage}
-                    </p>
-                  </div>
-                )}
-
-                {status === 'idle' && (
-                  <p className="text-sm text-slate-500 dark:text-slate-400 text-center mt-6">
-                    {t('form.response')}
-                  </p>
-                )}
-              </div>
-            </motion.div>
-          </div>
+          <h2 className="label mt-10 font-mono text-ink-muted">{t('info.elsewhere')}</h2>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {socials.map(({ key, href, Icon }) => (
+              <li key={key}>
+                <a href={href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-raised px-4 py-2 text-[15px] font-medium hover:bg-line">
+                  <Icon className="h-4 w-4" /> {key} <ArrowUpRight className="h-3.5 w-3.5 text-ink-muted" />
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
-      </div>
-      
-      <Footer />
-    </main>
+
+        <div className="rounded-[16px] bg-raised p-6 sm:p-9">
+          <h2 className="text-[26px] font-bold">{t('form.title')}</h2>
+          {status === 'success' ? (
+            <p role="status" className="mt-6 flex items-start gap-3 rounded-[10px] bg-forge px-5 py-4 text-on-forge">
+              <Check className="mt-0.5 h-5 w-5 shrink-0" /> {t('form.success')}
+            </p>
+          ) : (
+            <form onSubmit={handleSubmit} className="mt-6 flex flex-col gap-5" noValidate={false}>
+              <div className="grid gap-5 sm:grid-cols-2">
+                {fields.map((f) => (
+                  <label key={f} className={`flex flex-col gap-2 ${f === 'subject' ? 'sm:col-span-2' : ''}`}>
+                    <span className="text-[14px] font-medium">{t(`form.${f}.label`)}</span>
+                    <input
+                      name={f}
+                      type={f === 'email' ? 'email' : 'text'}
+                      autoComplete={f === 'name' ? 'name' : f === 'email' ? 'email' : 'organization'}
+                      required={f !== 'subject'}
+                      value={formData[f]}
+                      onChange={handleChange}
+                      placeholder={t(`form.${f}.placeholder`)}
+                      className={input}
+                    />
+                  </label>
+                ))}
+              </div>
+              <label className="flex flex-col gap-2">
+                <span className="text-[14px] font-medium">{t('form.message.label')}</span>
+                <textarea name="message" required rows={6} value={formData.message} onChange={handleChange} placeholder={t('form.message.placeholder')} className={`${input} resize-y`} />
+              </label>
+              {status === 'error' && (
+                <p role="alert" className="rounded-[8px] bg-spark-soft px-4 py-3 text-[15px] text-ink">{t('form.error')}</p>
+              )}
+              <div className="flex flex-wrap items-center gap-x-6 gap-y-3 pt-1">
+                <button type="submit" disabled={status === 'loading'} className={`${btnSpark} disabled:cursor-wait disabled:opacity-70 disabled:hover:translate-y-0`}>
+                  {status === 'loading' ? t('form.sending') : t('form.submit')} <Send className="h-4 w-4" />
+                </button>
+                <span className="text-[13px] text-ink-muted">{t('form.response')}</span>
+              </div>
+            </form>
+          )}
+        </div>
+      </section>
+    </Layout>
   );
 }
-

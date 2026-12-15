@@ -17,10 +17,10 @@ export default function TermsPage() {
   ];
 
   return (
-    <main className="min-h-screen bg-white dark:bg-slate-950">
+    <main className="min-h-screen bg-paper">
       <Navbar />
       
-      <div className="pt-24 sm:pt-28 md:pt-32 pb-12 sm:pb-16 md:pb-24 px-4 sm:px-6 md:px-12 lg:px-24">
+      <div className="pt-10 sm:pt-14 md:pt-16 pb-12 sm:pb-16 md:pb-24 px-4 sm:px-6 md:px-12 lg:px-24">
         <div className="max-w-4xl mx-auto">
           {/* Header */}
           <motion.div
@@ -29,14 +29,14 @@ export default function TermsPage() {
             transition={{ duration: 0.6 }}
             className="mb-8 sm:mb-12 md:mb-16"
           >
-            <div className="inline-flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 mb-4 sm:mb-6">
+            <div className="inline-flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full bg-slate-100 dark:bg-raised border border-slate-200 dark:border-slate-800 mb-4 sm:mb-6">
               <Scale className="w-4 h-4 sm:w-5 sm:h-5 text-slate-600 dark:text-slate-400" />
               <span className="text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-400">
                 {t('badge')}
               </span>
             </div>
             
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-white mb-4 sm:mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 dark:text-ink mb-4 sm:mb-6">
               {t('title')}
             </h1>
             
@@ -62,11 +62,11 @@ export default function TermsPage() {
                   className="border-b border-slate-200 dark:border-slate-800 pb-12 last:border-0"
                 >
                   <div className="flex items-start gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-xl bg-slate-100 dark:bg-slate-900 flex items-center justify-center flex-shrink-0">
-                      <Icon className="w-6 h-6 text-slate-900 dark:text-white" />
+                    <div className="w-12 h-12 rounded-xl bg-slate-100 dark:bg-raised flex items-center justify-center flex-shrink-0">
+                      <Icon className="w-6 h-6 text-slate-900 dark:text-ink" />
                     </div>
                     <div>
-                      <h2 className="text-2xl font-bold text-slate-900 dark:text-white mb-4">
+                      <h2 className="text-2xl font-bold text-slate-900 dark:text-ink mb-4">
                         {t(`${section.key}.title`)}
                       </h2>
                       <div className="prose prose-slate dark:prose-invert max-w-none">
@@ -98,12 +98,12 @@ export default function TermsPage() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.6 }}
-            className="mt-16 p-8 bg-slate-50 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800"
+            className="mt-16 p-8 bg-slate-50 dark:bg-raised rounded-2xl border border-slate-200 dark:border-slate-800"
           >
             <div className="flex items-start gap-4">
-              <AlertCircle className="w-6 h-6 text-slate-900 dark:text-white flex-shrink-0 mt-1" />
+              <AlertCircle className="w-6 h-6 text-slate-900 dark:text-ink flex-shrink-0 mt-1" />
               <div>
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-4">
+                <h3 className="text-xl font-bold text-slate-900 dark:text-ink mb-4">
                   {t('notice.title')}
                 </h3>
                 <p className="text-slate-600 dark:text-slate-400">
