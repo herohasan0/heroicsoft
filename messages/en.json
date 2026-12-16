@@ -421,7 +421,6 @@
     }
   },
   "common": {
-    "demoNote": "In this demo. Bramlow Valves is an invented company.",
     "bookCall": "Book a 20-minute call",
     "learnFree": "Learn it free",
     "watch": "Watch",
@@ -496,7 +495,7 @@
           "tech": "RAG",
           "status": "live",
           "metric": "Answer time",
-          "before": "6h",
+          "before": "6 hours",
           "after": "3s"
         },
         {

@@ -38,7 +38,6 @@ export default function HomePage() {
               {c('learnFree')}
             </Link>
           </div>
-          <p className="mt-10 text-[13px] text-ink-muted">{c('demoNote')}</p>
         </div>
         <DemoReplay />
       </section>

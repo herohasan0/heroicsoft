@@ -30,11 +30,5 @@ export function BeforeAfter({ label, before, after, size = 'md', onForge = false
 }
 
 export function Avatar({ size = 64 }: { size?: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 32 32" role="img" aria-label="HeroicSoft">
-      <circle cx="16" cy="16" r="16" fill="#13463F" />
-      <path d="M9 8.5h3.2v5.6h6.4V8.5h3.2v15h-3.2v-6.4h-6.4v6.4H9z" fill="#F5F3EE" />
-      <rect x="22.6" y="20.3" width="3.2" height="3.2" fill="#E4570F" />
-    </svg>
-  );
+  return <img src="/profile-picture-hs.png" width={size} height={size} alt="HeroicSoft" className="rounded-full" />;
 }

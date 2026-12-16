@@ -421,7 +421,6 @@
     }
   },
   "common": {
-    "demoNote": "Bu demoda. Bramlow Valves hayalî bir şirkettir.",
     "bookCall": "20 dakikalık görüşme ayarlayın",
     "learnFree": "Ücretsiz öğrenin",
     "watch": "İzle",
@@ -496,7 +495,7 @@
           "tech": "RAG",
           "status": "live",
           "metric": "Yanıt süresi",
-          "before": "6h",
+          "before": "6 saat",
           "after": "3s"
         },
         {
