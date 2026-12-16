@@ -1,6 +1,7 @@
 export const LINKS = {
   youtube: 'https://www.youtube.com/@HeroicSoft',
-  episode1: 'https://www.youtube.com/watch?v=FTUjIuz9wpk',
+  // Episode number → YouTube video id
+  videos: { '01': 'FTUjIuz9wpk', '02': 'XDXIHexT66k' } as Record<string, string>,
   episode1Id: 'FTUjIuz9wpk',
   linkedin: 'https://www.linkedin.com/in/hasan-kahraman0/',
   github: 'https://github.com/herohasan0',

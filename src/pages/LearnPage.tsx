@@ -36,7 +36,7 @@ export default function LearnPage() {
                 </span>
                 <span className="flex flex-wrap gap-x-5 gap-y-2">
                   {m.video && (
-                    <a href={LINKS.episode1} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-display font-semibold hover:underline">
+                    <a href={`https://www.youtube.com/watch?v=${LINKS.videos[m.n.padStart(2, '0')]}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 font-display font-semibold hover:underline">
                       <Play className="h-4 w-4 fill-current" /> {t('video')}
                     </a>
                   )}

@@ -503,10 +503,10 @@
           "n": "02",
           "t": "Send quotes in minutes, not days",
           "tech": "AI agent + tools",
-          "status": "building",
+          "status": "live",
           "metric": "Quote time",
           "before": "2 days",
-          "after": "?"
+          "after": "20s"
         },
         {
           "n": "03",
@@ -573,7 +573,7 @@
         "d": "Turns a customer email into a draft quote: products, prices, stock, delivery and shipping. A person approves every quote before it goes out.",
         "tech": "AI agent + tools",
         "ep": "02",
-        "status": "building"
+        "status": "live"
       },
       {
         "t": "Connect your tools",
@@ -635,8 +635,9 @@
       {
         "n": "2",
         "t": "AI agents: an LLM in a loop with tools",
-        "status": "building",
-        "sheet": "agents"
+        "status": "live",
+        "sheet": "agents",
+        "video": true
       },
       {
         "n": "3",

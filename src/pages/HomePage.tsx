@@ -99,7 +99,7 @@ export default function HomePage() {
                 <span className="flex items-center gap-6 md:justify-end">
                   {b.metric && <BeforeAfter label={b.metric} before={b.before!} after={b.after!} />}
                   {b.status === 'live' && (
-                    <a href={LINKS.episode1} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-display font-semibold text-spark-text hover:underline">
+                    <a href={`https://www.youtube.com/watch?v=${LINKS.videos[b.n]}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 font-display font-semibold text-spark-text hover:underline">
                       {c('watch')} <ArrowUpRight className="h-4 w-4" />
                     </a>
                   )}
