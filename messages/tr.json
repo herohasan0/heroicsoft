@@ -503,10 +503,10 @@
           "n": "02",
           "t": "Teklifleri günler değil, dakikalar içinde gönderin",
           "tech": "Yapay zekâ ajanı + araçlar",
-          "status": "building",
+          "status": "live",
           "metric": "Teklif süresi",
           "before": "2 gün",
-          "after": "?"
+          "after": "20 sn"
         },
         {
           "n": "03",
@@ -573,7 +573,7 @@
         "d": "Müşteri e-postasını taslak bir teklife çevirir: ürünler, fiyatlar, stok, teslimat ve nakliye. Her teklifi göndermeden önce bir insan onaylar.",
         "tech": "Yapay zekâ ajanı + araçlar",
         "ep": "02",
-        "status": "building"
+        "status": "live"
       },
       {
         "t": "Araçlarınızı bağlayın",
@@ -635,8 +635,9 @@
       {
         "n": "2",
         "t": "Yapay zekâ ajanları: araçlarla döngüdeki bir LLM",
-        "status": "building",
-        "sheet": "agents"
+        "status": "live",
+        "sheet": "agents",
+        "video": true
       },
       {
         "n": "3",

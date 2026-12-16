@@ -38,7 +38,7 @@ export default function WorkPage() {
                 <p className={`max-w-[60ch] text-[17px] leading-7 ${i === 0 ? 'text-on-forge' : 'text-ink-muted'}`}>{o.d}</p>
                 <span className={`label ${i === 0 ? 'text-on-forge-muted' : 'text-ink-muted'}`}>
                   {o.status === 'live' ? (
-                    <a href={LINKS.episode1} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-on-forge hover:underline">
+                    <a href={`https://www.youtube.com/watch?v=${LINKS.videos[o.ep]}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-on-forge hover:underline">
                       {t('epLabel')} {o.ep} · {c('watch')} <ArrowUpRight className="h-3.5 w-3.5" />
                     </a>
                   ) : (
