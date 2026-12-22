@@ -29,7 +29,7 @@ export default function Footer() {
         <div>
           <h3 className="label mb-4 font-mono text-ink-muted">{t('explore')}</h3>
           <div className={col}>
-            {['work', 'learn', 'about', 'contact'].map((k) => (
+            {['work', 'apps', 'learn', 'about', 'contact'].map((k) => (
               <Link key={k} href={`/${k}`} className={a}>{n(k)}</Link>
             ))}
           </div>

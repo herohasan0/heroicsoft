@@ -6,6 +6,7 @@ import HomePage from '@/pages/HomePage';
 import AboutPage from '@/pages/AboutPage';
 import ContactPage from '@/pages/ContactPage';
 import WorkPage from '@/pages/WorkPage';
+import AppsPage from '@/pages/AppsPage';
 import LearnPage from '@/pages/LearnPage';
 import CheatsheetPage from '@/pages/CheatsheetPage';
 import PrivacyPage from '@/pages/PrivacyPage';
@@ -28,6 +29,7 @@ function LocaleRoute() {
         <Route path="contact" element={<ContactPage />} />
         <Route path="work" element={<WorkPage />} />
         <Route path="services" element={<Navigate to={`/${locale}/work`} replace />} />
+        <Route path="apps" element={<AppsPage />} />
         <Route path="learn" element={<LearnPage />} />
         <Route path="learn/:sheet" element={<CheatsheetPage />} />
         <Route path="privacy" element={<PrivacyPage />} />
