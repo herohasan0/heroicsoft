@@ -1,6 +1,7 @@
 {
   "nav": {
     "work": "Hizmetler",
+    "apps": "Uygulamalar",
     "learn": "Öğren",
     "videos": "Videolar",
     "about": "Hakkımda",
@@ -784,6 +785,40 @@
         "Birbirine benzeyen çok fazla araç.",
         "İnsan kontrolü olmadan otomatik göndermek."
       ]
+    }
+  },
+  "apps": {
+    "title": "Kendi tasarlayıp geliştirdiğim uygulamalar",
+    "lead": "Fabrika demolarının dışında, bunlar kendi ürünlerim: telefon uygulamaları, tarayıcıda çalışan bir araç ve bankalar için kimlik doğrulama.",
+    "site": "Web sitesi",
+    "open": "Editörü aç",
+    "demo": "Demo isteyin",
+    "shot": "ekran görüntüsü",
+    "items": {
+      "som16": {
+        "tag": "iOS · Android · Yapay zekâ",
+        "d": "Türkiye için harcama takibi. Kart ekstrenizi iletin; yapay zekâ her işlemi okur, kategorisine ayırır ve toplamı kontrol eder."
+      },
+      "glimmo": {
+        "tag": "Çocuk · Yapay zekâ hikâyeleri",
+        "d": "Çocuğunuzun kahraman olduğu uyku öncesi hikâyeleri. Her hikâye ona özel yazılır ve seslendirilir, sonra ne olacağını o seçer."
+      },
+      "prunely": {
+        "tag": "iOS",
+        "d": "Dolu fotoğraf galerisini kaydırarak temizler: sola sil, sağa tut. Hesap yok, reklam yok, fotoğraflar telefondan çıkmaz."
+      },
+      "ayet": {
+        "tag": "iOS · Android",
+        "d": "Kur'an'ı âyet âyet okuyun: meal, tefsir, sesli okuma ve üzerine düşünmek için kısa bir çalışma kartı."
+      },
+      "kapi": {
+        "tag": "SDK + API · Görüntü işleme",
+        "d": "Türkiye’deki bankalar ve fintech’ler için uzaktan kimlik doğrulama. Kimlik kartını okur, selfie ile karşılaştırır ve kararı sisteminize gönderir. Çalışan bir demo, henüz canlı kullanımda değil."
+      },
+      "editor": {
+        "tag": "Tarayıcı",
+        "d": "Tamamen tarayıcıda çalışan video editörü: zaman çizelgesi, yazılar, sessizlik temizleme ve 4K dışa aktarma. Dosyalar bilgisayarınızda kalır. En iyi Chrome’da çalışır."
+      }
     }
   }
 }

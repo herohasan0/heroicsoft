@@ -10,6 +10,7 @@ import { container, LINKS } from '@/components/site';
 
 const items = [
   { key: 'work', href: '/work' },
+  { key: 'apps', href: '/apps' },
   { key: 'learn', href: '/learn' },
   { key: 'about', href: '/about' },
   { key: 'contact', href: '/contact' },
@@ -45,7 +46,7 @@ export default function Navbar() {
           <Wordmark />
         </Link>
 
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-8 lg:flex">
           {items.map((i) => (
             <NavLink key={i.key} to={`/${locale}${i.href}`} className={linkCls}>
               {t(i.key)}
@@ -60,7 +61,7 @@ export default function Navbar() {
           </span>
         </div>
 
-        <div className="flex items-center gap-1 md:hidden">
+        <div className="flex items-center gap-1 lg:hidden">
           <LanguageSwitcher />
           <ThemeToggle />
           <button
@@ -77,7 +78,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div id="mobile-menu" className="md:hidden">
+        <div id="mobile-menu" className="lg:hidden">
           <div className={`${container} flex flex-col pb-6`}>
             {items.map((i) => (
               <NavLink

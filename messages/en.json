@@ -1,6 +1,7 @@
 {
   "nav": {
     "work": "Work",
+    "apps": "Apps",
     "learn": "Learn",
     "videos": "Videos",
     "about": "About",
@@ -784,6 +785,40 @@
         "Too many similar tools.",
         "Sending automatically, with no human check."
       ]
+    }
+  },
+  "apps": {
+    "title": "Apps I design and build myself",
+    "lead": "Beyond the factory demos, these are my own products: phone apps, a browser tool and an identity check for banks.",
+    "site": "Website",
+    "open": "Open the editor",
+    "demo": "Ask for a demo",
+    "shot": "screenshot",
+    "items": {
+      "som16": {
+        "tag": "iOS · Android · AI",
+        "d": "Expense tracker for Turkey. Forward a card statement and AI reads every transaction, sorts it into a category and checks the total. The App Store version is listed in Turkey."
+      },
+      "glimmo": {
+        "tag": "Kids · AI stories",
+        "d": "Bedtime stories where your child is the hero. Each one is written and narrated for them, and they choose what happens next."
+      },
+      "prunely": {
+        "tag": "iOS",
+        "d": "Clears a full camera roll by swiping: left to delete, right to keep. No account and no ads, and photos never leave the phone."
+      },
+      "ayet": {
+        "tag": "iOS · Android",
+        "d": "The Quran one verse at a time, with translation, commentary, recitation and a short study card to reflect on."
+      },
+      "kapi": {
+        "tag": "SDK + API · Computer vision",
+        "d": "Remote identity check for Turkish banks and fintechs. It reads the ID card, compares it with a selfie and sends the decision to your system. A working demo, not yet in production."
+      },
+      "editor": {
+        "tag": "Browser",
+        "d": "A video editor that runs entirely in the browser, with a timeline, text, silence removal and 4K export. Files stay on your computer. Works best in Chrome."
+      }
     }
   }
 }
